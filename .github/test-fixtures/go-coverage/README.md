@@ -12,5 +12,6 @@ node .github/test-fixtures/go-coverage/report.cjs
 The opt-in report instruments all authored TypeScript and runs the existing
 rules and browser tests plus the additional cases. Browser specs are copied
 to a temporary checkout and use localhost instead of their usual file URL.
-No test tools are needed at runtime. GitHub does not automatically run this
-report and no coverage percentage is enforced.
+No test tools are needed at runtime. Pull requests get the same report as a
+non-blocking CI step; no coverage percentage is enforced. The remaining gaps
+include defensive startup checks and branches a legal Go position cannot reach.
